@@ -1,0 +1,7 @@
+numpy
+pandas==2.2.3
+matplotlib
+scikit-learn
+featuretools==1.29.0
+gdown
+setuptools<81
